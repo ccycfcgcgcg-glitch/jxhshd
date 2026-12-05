@@ -16,7 +16,7 @@ proxies:
     headers:
       Host: lk-free.crazyhearthacker.store
 - name: 🇱🇰 斯里兰卡 (Sri Lanka) 02 - xiaohe
-  server: 172.64.154.211
+  server: 188.114.99.0
   port: 8080
   udp: true
   type: vless
