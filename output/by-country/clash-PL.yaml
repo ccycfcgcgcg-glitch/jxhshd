@@ -38,6 +38,7 @@ proxies:
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: ''
